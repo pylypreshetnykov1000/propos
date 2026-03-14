@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import TrustBar from './components/TrustBar';
 import Features from './components/Features';
 import MultiChannel from './components/MultiChannel';
+import HowItWorks from './components/HowItWorks';
 import CallToAction from './components/CallToAction';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
@@ -22,6 +23,7 @@ export default function App() {
         <TrustBar />
         <Features />
         <MultiChannel />
+        <HowItWorks />
         <CallToAction onStartSelling={openModal} />
         <Footer />
         <ContactModal open={modalOpen} onClose={closeModal} />

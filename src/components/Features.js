@@ -7,26 +7,26 @@ const features = [
   {
     icon: Zap,
     color: '#3b82f6',
-    title: 'List Faster',
-    desc: 'Streamlined listing process saves you hours every day with intelligent automation and bulk operations.',
+    title: 'Bulk Upload & Management',
+    desc: 'Upload your ticket listings in bulk via CSV or connect your marketplaces via API. Streamlined to save you hours every day.',
   },
   {
     icon: DollarSign,
     color: '#10b981',
-    title: 'Sell Quicker',
-    desc: 'Maximize exposure across all major platforms simultaneously to reach the widest audience possible.',
+    title: 'Marketplace Integrations',
+    desc: 'Automatically list on top marketplaces like StubHub, Vivid Seats, SeatGeek, and more — all from one dashboard.',
   },
   {
     icon: CheckCircle,
     color: '#8b5cf6',
-    title: 'Prevent Overselling',
-    desc: 'Real-time inventory sync across every channel eliminates costly double sales completely.',
+    title: 'Smart Pricing Engine',
+    desc: 'Let intelligent algorithms handle dynamic pricing for maximum profits. Real-time adjustments based on market demand.',
   },
   {
     icon: Package,
     color: '#f59e0b',
-    title: 'Streamline Fulfillment',
-    desc: 'Automated processes handle everything from sale confirmation to delivery completion seamlessly.',
+    title: 'Secure & Scalable',
+    desc: 'Your data is protected with enterprise-grade security. Our platform grows with your business — no limits.',
   },
 ];
 
@@ -43,9 +43,8 @@ export default function Features() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.55 }}
         >
-          <span className="feat__pill">Features</span>
           <h2 className="feat__heading">
-            A Powerful Multi-Channel <span className="gradient-text">Solution</span>
+            Why Choose <span className="gradient-text">MyPosPro?</span>
           </h2>
           <p className="feat__sub">
             Built for ticket sellers who demand excellence, with cutting-edge tools
@@ -62,12 +61,14 @@ export default function Features() {
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.15 + i * 0.1, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="feat__card-icon" style={{ '--accent': f.color }}>
-                <f.icon size={22} />
+              <div className="feat__card-top">
+                <div className="feat__card-icon" style={{ '--accent': f.color }}>
+                  <f.icon size={22} />
+                </div>
               </div>
               <h3 className="feat__card-title">{f.title}</h3>
               <p className="feat__card-desc">{f.desc}</p>
-              <div className="feat__card-corner" style={{ background: f.color }} />
+              <div className="feat__card-glow" style={{ '--accent': f.color }} />
             </motion.article>
           ))}
         </div>

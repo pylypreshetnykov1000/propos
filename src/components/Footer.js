@@ -6,7 +6,7 @@ const linkGroups = [
   { title: 'Platform', links: [
     { label: 'Features', href: '#features' },
     { label: 'Multi-Channel', href: '#multichannel' },
-    { label: 'Pricing', href: '#contact' },
+    { label: 'How It Works', href: '#how-it-works' },
   ]},
   { title: 'Company', links: [
     { label: 'About', href: '#contact' },
@@ -34,8 +34,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="footer__desc">
-              The most advanced ticket broker platform in the industry. Built by
-              brokers, for brokers who want to dominate their markets.
+              100% free to use. We only charge a small fee per sale.
             </p>
           </div>
 
@@ -49,13 +48,20 @@ export default function Footer() {
           ))}
         </div>
 
+        <div className="footer__tagline">
+          <h2 className="footer__tagline-text">
+            Turn your passion<br />
+            <span className="footer__tagline-accent">into profit</span>
+          </h2>
+        </div>
+
         <div className="footer__bottom">
           <span className="footer__copy">
             &copy; {new Date().getFullYear()} MyPosPro. All rights reserved.
           </span>
           <div className="footer__legal">
-            <a href="#contact" className="footer__legal-link">Privacy</a>
-            <a href="#contact" className="footer__legal-link">Terms</a>
+            <a href="#contact" className="footer__legal-link">Privacy Policy</a>
+            <a href="#contact" className="footer__legal-link">Terms & Conditions</a>
           </div>
         </div>
       </div>
