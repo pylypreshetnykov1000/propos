@@ -10,7 +10,7 @@ const navLinks = [
   { label: 'Contact', href: '#contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ onStartSelling }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
@@ -74,7 +74,7 @@ export default function Navbar() {
             </button>
 
             <a href="#contact" className="navbar__signin">Sign In</a>
-            <a href="#contact" className="navbar__cta">Start Selling</a>
+            <button className="navbar__cta" onClick={onStartSelling}>Start Selling</button>
           </div>
 
           <div className="navbar__mobile-right">
@@ -131,7 +131,7 @@ export default function Navbar() {
               </nav>
               <div className="navbar__mobile-footer">
                 <a href="#contact" className="navbar__mobile-signin" onClick={() => setMobileOpen(false)}>Sign In</a>
-                <a href="#contact" className="navbar__mobile-cta" onClick={() => setMobileOpen(false)}>Start Selling</a>
+                <button className="navbar__mobile-cta" onClick={() => { setMobileOpen(false); onStartSelling(); }}>Start Selling</button>
               </div>
             </motion.div>
           </motion.div>

@@ -9,7 +9,7 @@ const stats = [
   { value: '24/7', label: 'Multi-Channel Sync' },
 ];
 
-export default function Hero() {
+export default function Hero({ onStartSelling }) {
   return (
     <section className="hero">
       <div className="hero__bg">
@@ -73,9 +73,9 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.65, duration: 0.5 }}
         >
-          <a href="#contact" className="btn btn--primary btn--lg">
+          <button className="btn btn--primary btn--lg" onClick={onStartSelling}>
             Start Selling <ArrowRight size={18} />
-          </a>
+          </button>
           <a href="#features" className="btn btn--ghost btn--lg">
             <Play size={16} /> See How It Works
           </a>

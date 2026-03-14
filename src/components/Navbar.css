@@ -123,6 +123,9 @@
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
   border-radius: var(--radius-full);
   transition: all var(--transition-normal);
   box-shadow: var(--shadow-button);
@@ -209,6 +212,9 @@
   text-decoration: none;
   font-size: 15px;
   font-weight: 600;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-button);
 }

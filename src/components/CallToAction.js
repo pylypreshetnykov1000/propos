@@ -3,7 +3,7 @@ import { motion, useInView } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import './CallToAction.css';
 
-export default function CallToAction() {
+export default function CallToAction({ onStartSelling }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-80px' });
 
@@ -28,9 +28,9 @@ export default function CallToAction() {
           </p>
 
           <div className="cta__btns">
-            <a href="https://mypospro.com/" className="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">
+            <button className="btn btn--primary btn--lg" onClick={onStartSelling}>
               Start Selling <ArrowRight size={18} />
-            </a>
+            </button>
             <a href="mailto:contact@mypospro.com" className="btn btn--ghost btn--lg">
               Contact Sales
             </a>
